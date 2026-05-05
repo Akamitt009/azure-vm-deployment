@@ -1,13 +1,13 @@
 # Azure Virtual Machine Deployment
 
-## 📌 Overview
+## Overview
 This project focuses on provisioning and configuring a Virtual Machine on Microsoft Azure.
 
-## ⚙️ Steps Performed
+## Steps Performed
 - Created Virtual Machine  
 - Configured OS and initial setup  
 - Assigned Public IP  
 - Enabled remote access  
 
-## 🚀 Skills Used
+## Skills Used
 Azure VM, Networking, System Configuration
